@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BonSanté | Log in</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<main class="window">
+  <section class="panel">
+    <header>
+      <a href="#" class="logo" id="logo">Bon<span>Santé</span></a>
+      <div class="lang">
+        <button type="button" id="langBtn" aria-expanded="false"><i class="flag" id="flag">🇺🇸</i><b id="langName">En</b><i class="chev"></i></button>
+        <ul id="langMenu">
+          <li><button type="button" data-lang="en">🇺🇸 English</button></li>
+          <li><button type="button" data-lang="fr">🇫🇷 Français</button></li>
+          <li><button type="button" data-lang="es">🇪🇸 Español</button></li>
+        </ul>
+      </div>
+    </header>
+
+    <div class="body">
+      <h1 data-t="hello">Hello!</h1>
+      <p class="lead" data-t="lead"></p>
+      <form id="form" novalidate>
+        <div class="field">
+          <input id="email" type="email" autocomplete="email" data-p="email" aria-label="Email address">
+          <small id="emailErr" aria-live="polite"></small>
+        </div>
+        <div class="field">
+          <input id="password" type="password" autocomplete="current-password" data-p="password" aria-label="Password">
+          <button type="button" class="eye" id="eye" data-t="show"></button>
+          <small id="passErr" aria-live="polite"></small>
+        </div>
+        <button type="button" class="link" id="forgot" data-t="forgot"></button>
+        <button type="submit" class="primary" id="submit"><span data-t="next"></span></button>
+      </form>
+      <div class="done" id="done" hidden>
+        <svg viewBox="0 0 52 52"><circle cx="26" cy="26" r="24"/><path d="M15 27l8 8 15-17"/></svg>
+        <p data-t="done"></p>
+        <button type="button" class="link" id="back" data-t="back"></button>
+      </div>
+      <p class="help"><span data-t="help"></span><br><a href="mailto:support@bonsante.com">support@bonsante.com</a></p>
+    </div>
+    <footer>All rights reserved bonsante tech 2025</footer>
+  </section>
+
+  <aside class="visual">
+    <button type="button" class="glass" id="glass" aria-label="Show next message">
+      <span class="spinner"></span>
+      <span class="slide" id="slide"><strong id="title"></strong><span id="text"></span></span>
+      <span class="dots" id="dots"><i></i><i></i><i></i></span>
+    </button>
+  </aside>
+</main>
+<div class="toast" id="toast" role="status"></div>
+<script src="js/script.js"></script>
+</body>
+</html>
